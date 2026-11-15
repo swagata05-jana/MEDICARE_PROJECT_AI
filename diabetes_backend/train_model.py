@@ -1,4 +1,6 @@
 
+from pathlib import Path
+
 import pandas as pd
 import numpy as np
 import joblib
@@ -19,6 +21,11 @@ from sklearn.metrics import (
     roc_auc_score
 )
 
+BASE_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = BASE_DIR.parent
+DATASET_PATH = PROJECT_ROOT / "diabetes_dataset" / "diabetes.csv"
+MODEL_PATH = BASE_DIR / "diabetes_model.pkl"
+
 # 1. Load dataset
 columns = [
     "Pregnancies",
@@ -33,7 +40,7 @@ columns = [
 ]
 
 df = pd.read_csv(
-    "diabetes_dataset/diabetes.csv",
+    DATASET_PATH,
     names=columns
 )
 
@@ -155,7 +162,7 @@ for name, classifier in models.items():
         best_name = name
 
 # 8. Save the selected model
-joblib.dump(best_model, "diabetes_model.pkl")
+joblib.dump(best_model, MODEL_PATH)
 
 print("\n" + "=" * 50)
 print("Best model:", best_name)
