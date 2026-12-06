@@ -5,18 +5,15 @@
     box-sizing: border-box;
     font-family: "Segoe UI", Arial, sans-serif;
 }
-
 html {
     scroll-behavior: smooth;
 }
-
 body {
     background: #ffffff;
     color: #173b2f;
     line-height: 1.5;
     overflow-x: hidden;
 }
-
 :root {
     --primary: #15803d;
     --primary-dark: #14532d;
@@ -34,8 +31,6 @@ body {
     --chat-light: #eef2ff;
     --chat-border: #c7d2fe;
 }
-
-
 /* ================= NAVBAR ================= */
 
 .navbar {
@@ -53,27 +48,22 @@ body {
     box-shadow: 0 4px 20px rgba(21,128,61,0.08);
     z-index: 1000;
 }
-
 .logo {
     color: var(--primary);
     font-size: 27px;
     font-weight: 800;
 }
-
 .logo i {
     margin-right: 5px;
 }
-
 .logo span {
     color: var(--green);
 }
-
 nav ul {
     display: flex;
     gap: 27px;
     list-style: none;
 }
-
 nav a {
     color: #365c4a;
     text-decoration: none;
@@ -81,12 +71,10 @@ nav a {
     font-weight: 600;
     transition: 0.3s;
 }
-
 nav a:hover,
 nav a.active {
     color: var(--primary);
 }
-
 .start-btn {
     padding: 11px 20px;
     background: var(--primary);
@@ -97,12 +85,9 @@ nav a.active {
     font-weight: 700;
     transition: 0.3s;
 }
-
 .start-btn:hover {
     background: var(--green);
 }
-
-
 /* ================= HERO ================= */
 
 .hero {
@@ -112,7 +97,6 @@ nav a.active {
         radial-gradient(circle at 85% 25%, #dcfce7 0%, transparent 32%),
         linear-gradient(135deg, #ffffff, #f0fdf4);
 }
-
 .hero-content {
     max-width: 1200px;
     margin: auto;
@@ -121,7 +105,6 @@ nav a.active {
     gap: 70px;
     align-items: center;
 }
-
 .badge {
     display: inline-flex;
     gap: 8px;
@@ -133,18 +116,15 @@ nav a.active {
     font-weight: 700;
     margin-bottom: 20px;
 }
-
 .hero-left h1 {
     font-size: clamp(42px,5vw,65px);
     line-height: 1.05;
     margin-bottom: 25px;
 }
-
 .hero-left h1 span {
     display: block;
     color: var(--primary);
 }
-
 .hero-left > p {
     max-width: 620px;
     color: var(--muted);
@@ -152,13 +132,11 @@ nav a.active {
     line-height: 1.7;
     margin-bottom: 30px;
 }
-
 .hero-buttons {
     display: flex;
     gap: 15px;
     flex-wrap: wrap;
 }
-
 .primary-btn,
 .secondary-btn {
     display: inline-flex;
@@ -172,29 +150,23 @@ nav a.active {
     font-size: 14px;
     transition: 0.3s;
 }
-
 .primary-btn {
     color: white;
     background: var(--primary);
     box-shadow: 0 7px 18px rgba(21,128,61,0.2);
 }
-
 .primary-btn:hover {
     background: var(--green);
     transform: translateY(-2px);
 }
-
 .secondary-btn {
     color: var(--primary);
     background: white;
     border: 1px solid #b9dfc4;
 }
-
 .secondary-btn:hover {
     background: var(--soft-green);
 }
-
-
 /* ================= HERO FEATURES ================= */
 
 .hero-features {
@@ -203,13 +175,11 @@ nav a.active {
     margin-top: 45px;
     flex-wrap: wrap;
 }
-
 .mini-feature {
     display: flex;
     align-items: center;
     gap: 10px;
 }
-
 .mini-feature > i {
     width: 42px;
     height: 42px;
@@ -220,18 +190,14 @@ nav a.active {
     color: var(--primary);
     border-radius: 10px;
 }
-
 .mini-feature strong {
     display: block;
     font-size: 13px;
 }
-
 .mini-feature small {
     color: var(--muted);
     font-size: 11px;
 }
-
-
 /* ================= DOCTOR ================= */
 
 .hero-right {
@@ -239,7 +205,6 @@ nav a.active {
     display: flex;
     justify-content: center;
 }
-
 .doctor-card {
     width: 430px;
     max-width: 100%;
@@ -250,7 +215,6 @@ nav a.active {
     border: 1px solid #e0f2e5;
     box-shadow: 0 20px 60px rgba(21,128,61,0.15);
 }
-
 .doctor-image {
     width: 250px;
     height: 250px;
@@ -259,7 +223,6 @@ nav a.active {
     background: linear-gradient(135deg, #dcfce7, #f0fdf4);
     position: relative;
 }
-
 .doctor-head {
     position: absolute;
     top: 40px;
@@ -267,7 +230,6 @@ nav a.active {
     width: 65px;
     height: 65px;
 }
-
 .doctor-face {
     width: 65px;
     height: 65px;
@@ -275,7 +237,6 @@ nav a.active {
     background: #f6c7a7;
     border-radius: 50%;
 }
-
 .doctor-hair {
     position: absolute;
     top: -5px;
@@ -285,7 +246,6 @@ nav a.active {
     border-radius: 40px 40px 15px 15px;
     z-index: 2;
 }
-
 .eye {
     position: absolute;
     top: 30px;
@@ -295,15 +255,12 @@ nav a.active {
     border-radius: 50%;
     z-index: 3;
 }
-
 .eye-left {
     left: 20px;
 }
-
 .eye-right {
     right: 20px;
 }
-
 .mouth {
     position: absolute;
     bottom: 14px;
