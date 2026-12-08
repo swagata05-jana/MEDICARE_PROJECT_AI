@@ -8,71 +8,50 @@ document.addEventListener("DOMContentLoaded", function () {
     const searchInput = document.getElementById("searchInput");
     const searchResults = document.getElementById("searchResults");
     const searchBtn = document.getElementById("searchBtn");
-
     if (searchInput && searchResults && searchBtn) {
-
         const searchItems = searchResults.querySelectorAll(".search-item");
-
         // Show matching search results
         searchInput.addEventListener("input", function () {
-
             const query = searchInput.value.toLowerCase().trim();
             let found = false;
-
             searchItems.forEach(function (item) {
-
                 const text = item.textContent.toLowerCase();
-
                 if (query !== "" && text.includes(query)) {
                     item.style.display = "flex";
                     found = true;
                 } else {
                     item.style.display = "none";
                 }
-
             });
-
             if (query.length > 0 && found) {
                 searchResults.classList.remove("hidden");
             } else {
                 searchResults.classList.add("hidden");
             }
-
         });
-
         // Search result click
         searchItems.forEach(function (item) {
-
             item.addEventListener("click", function () {
-
                 const target = this.getAttribute("data-target");
                 const targetElement = document.getElementById(target);
-
                 searchInput.value = this.textContent.trim();
                 searchResults.classList.add("hidden");
-
                 if (targetElement) {
                     targetElement.scrollIntoView({
                         behavior: "smooth",
                         block: "center"
                     });
                 }
-
             });
-
         });
-
         // Search button
         searchBtn.addEventListener("click", function () {
-
             const query = searchInput.value.trim().toLowerCase();
-
             if (query === "") {
                 alert("Please enter a health condition.");
                 searchInput.focus();
                 return;
             }
-
             const conditions = [
                 "heart",
                 "cardiac",
@@ -82,11 +61,9 @@ document.addEventListener("DOMContentLoaded", function () {
                 "diabetes",
                 "sugar"
             ];
-
             const matched = conditions.some(function (condition) {
                 return query.includes(condition);
             });
-
             if (matched) {
 
                 const assessmentSection = document.getElementById("assessment");
