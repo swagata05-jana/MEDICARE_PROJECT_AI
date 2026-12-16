@@ -13,7 +13,7 @@ print("Loading data and training Logistic Regression model...")
 
 # 1. Load the cleaned dataset
 try:
-    df = pd.read_csv('MEDICARE_AI_PROJECT/stroke_ai_project/data/cleaned_stroke_data.csv')
+    df = pd.read_csv('stroke_ai_project/data/cleaned_stroke_data.csv')
 except FileNotFoundError:
     print("Error: 'cleaned_stroke_data.csv' not found.")
     exit()
